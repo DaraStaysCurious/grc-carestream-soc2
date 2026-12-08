@@ -47,6 +47,10 @@ and a security awareness training program that doesn't exist.
 | Moderate | Remediation within 90 days | Planned action |
 | Low | Monitor | Ongoing awareness |
 
+The timelines above are targets for starting action. The
+[remediation roadmap](remediation-roadmap.md) schedules full fixes,
+weighing effort and the SOC 2 Type I deadline.
+
 **Finding sources:**
 
 | Source | Findings generated |
@@ -146,14 +150,20 @@ and a security awareness training program that doesn't exist.
 
 ## Risk Scoring
 
+**How the level is set:** each rating converts to points
+(Very Low = 1, Low = 2, Moderate = 3, High = 6, Very High = 10).
+Likelihood, Exposure and Impact points are multiplied.
+180 or more is Very High, 100–179 is High, 30–99 is Moderate,
+and under 30 is Low.
+
 | Risk | Likelihood | Exposure | Impact | Risk Level |
 |------|-----------|---------|--------|-----------|
 | Unauthorized PHI access — insider | High | High | Very High | **Very High** |
 | Session workarounds — shared workstations | High | High | High | **Very High** |
 | FHIR integration breach | Moderate | High | Very High | **Very High** |
-| Platform unavailability — clinical impact | Moderate | High | Very High | **High** |
-| External PHI breach | Moderate | High | Very High | **High** |
-| Over-privileged accounts | High | High | High | **High** |
+| Platform unavailability — clinical impact | Moderate | High | Very High | **Very High** |
+| External PHI breach | Moderate | High | Very High | **Very High** |
+| Over-privileged accounts | High | High | High | **Very High** |
 | No DR plan — extended outage | Low | High | Very High | **High** |
 
 ---
@@ -178,7 +188,7 @@ observation period can begin.**
 
 **Dara Thomas** — GRC Analyst & Consultant | Human-Centered Risk & Compliance
 
-[LinkedIn](YOUR_LINKEDIN_URL) · dara.thomas.grc@gmail.com · [GitHub Portfolio](https://github.com/DaraStaysCurious)
+[LinkedIn](https://www.linkedin.com/in/darafthomas/) · dara.thomas.grc@gmail.com · [GitHub Portfolio](https://github.com/DaraStaysCurious)
 
 ---
 

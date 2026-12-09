@@ -22,9 +22,9 @@ This document maps HIPAA Security Rule safeguards onto SOC 2
 Trust Service Criteria controls, identifying where a single
 remediation closes gaps in both frameworks simultaneously.
 
-**Key finding:** 16 of CareStream's most critical remediations
-satisfy both SOC 2 and HIPAA requirements. Unified remediation
-reduces total implementation effort by an estimated 45%.
+**Key finding:** 16 of CareStream's remediations satisfy both
+SOC 2 and HIPAA requirements, so one piece of work and one set of
+evidence can serve both.
 
 ---
 
@@ -71,9 +71,12 @@ frameworks are complementary, not redundant.
 | Evaluation — periodic review | CC4 — Monitoring | None | ❌ High |
 
 > **HIPAA-specific requirement — no direct SOC 2 equivalent:**
-> Business Associate Agreements required with EHR integration
-> partners — Epic, Cerner, Allscripts. SOC 2 addresses vendor
-> risk broadly — HIPAA requires specific BAA contracts.
+> Business Associate Agreements (BAAs) are required with the
+> hospital customers CareStream serves and with subcontractors
+> that handle PHI for it, such as AWS. EHR vendors (Epic, Cerner,
+> Allscripts) usually act for the hospital, so a BAA with them is
+> needed only if they handle PHI on CareStream's behalf. SOC 2
+> addresses vendor risk broadly — HIPAA requires specific BAAs.
 
 ---
 
@@ -109,7 +112,7 @@ frameworks are complementary, not redundant.
 
 | Finding | HIPAA requirement | SOC 2 equivalent | Rating |
 |---------|------------------|-----------------|--------|
-| No BAAs with EHR integration partners | BAA requirement | CC9 — Vendor risk | **Critical** |
+| BAAs with hospital customers and AWS not verified | BAA requirement | CC9 — Vendor risk | **Critical** |
 | Terminated employee retained PHI access | Termination procedures | CC6 — Access removal | **Critical** |
 | Session timeout absent — shared clinical workstations | Automatic logoff | CC6 — Session management | **Critical** |
 | No privacy notice for patients | Privacy Rule | Privacy TSC — P1 | **High** |
@@ -150,7 +153,7 @@ HIPAA and SOC 2 while minimizing care delivery friction.
 | Establish and test disaster recovery plan | Contingency plan | A1 — Availability |
 | Implement vulnerability management program | Security management | CC7 — System operations |
 | Implement formal change management | Security management | CC8 — Change management |
-| Execute BAAs with EHR integration partners | BAA requirement | CC9 — Vendor risk |
+| Confirm and sign BAAs with hospital customers and AWS | BAA requirement | CC9 — Vendor risk |
 | Formally assess FHIR integrations | Security management | CC9, C1 — Vendor risk, confidentiality |
 | Establish data retention and disposal policy | Device and media controls | C1 — Confidentiality |
 | Implement privileged access management | Access controls | CC6 — Privileged access |
@@ -171,5 +174,5 @@ requirement and one SOC 2 control simultaneously.**
 
 ---
 
-*Part of the [grc-carestream-soc2](../README.md) repository.*
+*Part of the [grc-carestream-soc2](README.md) repository.*
 *Next: [remediation-roadmap.md](remediation-roadmap.md)*

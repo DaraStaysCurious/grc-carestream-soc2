@@ -3,6 +3,12 @@
 > routed around. They compete with patient care. This assessment
 > finds the controls that satisfy both.
 
+> **Note:** CareStream Health Technologies is a fictional company
+> created for this portfolio case study. Its people, customers,
+> incident and business figures are invented. Epic, Cerner,
+> Allscripts and AWS are real vendors; their connection to
+> CareStream is part of the scenario.
+
 ---
 
 ## Table of Contents
@@ -109,14 +115,14 @@ Nashville TN, AWS single-region, 85 healthcare organization customers
 ## Key Findings Preview
 
 - **Critical:** No formal offboarding process — terminated employee
-  accessed care team messaging 14 months ago; root cause unresolved
+  retained access to care team messaging 14 months ago; root cause unresolved
 - **Critical:** Session management controls absent — shared
   workstation sessions create PHI exposure risk across clinical
   settings
 - **Critical:** HL7 FHIR API integrations not formally assessed —
   EHR connections to Epic, Cerner, and Allscripts introduce
   third-party risk not currently managed
-- **High:** No formal security awareness training — clinical
+- **Critical:** No formal security awareness training — clinical
   staff handling PHI daily with no security training program
 
 *Full findings, risk scores, and remediation roadmap in the

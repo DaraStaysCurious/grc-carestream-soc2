@@ -73,7 +73,7 @@ weighing effort and the SOC 2 Type I deadline.
 |---------|--------|
 | **Threat source** | Current employees with excessive access, terminated employees with unrevoked access |
 | **Threat event** | Unauthorized access to patient clinical notes, medication records, care communications |
-| **Why it's the highest priority** | Demonstrated — terminated employee accessed care messaging 14 months ago; root cause unresolved; auditor will examine immediately |
+| **Why it's the highest priority** | Demonstrated — terminated employee retained access to care messaging 14 months ago; root cause unresolved; auditor will examine immediately |
 | **Human behavior angle** | Clinical staff request broad access "just in case" — over-privileged accounts are the norm, not the exception |
 | **Affected assets** | Patient clinical notes, care team communications, medication records |
 
@@ -170,8 +170,9 @@ and under 30 is Low.
 
 ## Risk Priority Summary
 
-**Four findings require immediate action before SOC 2
-observation period can begin.**
+**Four vulnerabilities need immediate action, well before the
+SOC 2 test period begins.** The past incident also needs a formal
+HIPAA breach risk assessment (see the remediation roadmap).
 
 | Priority | Finding | Rationale |
 |----------|---------|-----------|
@@ -192,5 +193,5 @@ observation period can begin.**
 
 ---
 
-*Part of the [grc-carestream-soc2](../README.md) repository.*
+*Part of the [grc-carestream-soc2](README.md) repository.*
 *Next: [soc2-tsc-assessment.md](soc2-tsc-assessment.md)*

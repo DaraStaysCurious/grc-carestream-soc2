@@ -3,11 +3,17 @@
 > of two competing imperatives: protect patient data and
 > enable care delivery. This assessment starts there.
 
+> **Note:** CareStream Health Technologies is a fictional company
+> created for this portfolio case study. Its people, customers,
+> incident and business figures are invented. Epic, Cerner,
+> Allscripts and AWS are real vendors; their connection to
+> CareStream is part of the scenario.
+
 ---
 
 ## Table of Contents
 - [Company Profile](#company-profile)
-- [SOC 2 Audit Context](#soc2-audit-context)
+- [SOC 2 Audit Context](#soc-2-audit-context)
 - [Asset Inventory](#asset-inventory)
 - [Data Classification](#data-classification)
 - [Stakeholder Map](#stakeholder-map)
@@ -56,7 +62,7 @@ clinical staff accounts. Root cause remains unresolved.
 | Element | Detail |
 |---------|--------|
 | Report type | SOC 2 Type II — controls operating effectively over time |
-| Audit period | 6 months minimum — must begin immediately to meet 4-month deadline |
+| Audit period | 3 months planned (months 4–6), after controls are in place |
 | Auditor | Independent CPA firm — not yet selected |
 | Trust Service Criteria | Security, Availability, Confidentiality, Privacy |
 | Report distribution | Shared with hospital customers under NDA |
@@ -70,11 +76,11 @@ clinical staff accounts. Root cause remains unresolved.
 | CareStream's obligation | — | Required by two existing customers |
 
 **Critical timeline constraint:**
-SOC 2 Type II requires a minimum 6-month observation period.
-CareStream's contract renewal deadline is 4 months away. This
-means the observation period must begin immediately — and
-CareStream will need to negotiate a bridge arrangement with
-customers while the full Type II report is being completed.
+A Type II report tests controls over a period of time. The AICPA
+sets no fixed minimum, but 3 months is the shortest typically
+seen, and CareStream's controls still have to be built. The
+4-month renewal deadline therefore needs a bridge: a Type I
+report at month 4, with Type II following around month 7.
 
 ---
 
@@ -143,7 +149,7 @@ against clinical workflow impact before finalization.
 
 | Constraint | Impact |
 |------------|--------|
-| 4-month contract renewal deadline | Type II observation period cannot be completed in time — bridge arrangement required |
+| 4-month contract renewal deadline | Type II report cannot realistically be completed in time — bridge arrangement required |
 | No prior SOC 2 audit | No baseline — gap analysis will be extensive |
 | HL7 FHIR integrations unassessed | Third-party risk across Epic, Cerner, Allscripts connections unknown |
 | Terminated employee incident unresolved | Root cause open 14 months — auditor will examine |
@@ -161,5 +167,5 @@ against clinical workflow impact before finalization.
 
 ---
 
-*Part of the [grc-carestream-soc2](../README.md) repository.*
+*Part of the [grc-carestream-soc2](README.md) repository.*
 *Next: [risk-assessment.md](risk-assessment.md)*

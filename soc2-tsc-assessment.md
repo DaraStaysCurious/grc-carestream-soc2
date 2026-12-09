@@ -34,7 +34,7 @@ creates unacceptable clinical availability risk.
 
 | Criteria | Maturity | Critical gaps |
 |----------|---------|--------------|
-| Security | Partial | Access management, session controls, offboarding |
+| Security | Minimal | Access management, session controls, offboarding |
 | Availability | Minimal | No DR plan, single region, no SLA defined |
 | Confidentiality | Partial | FHIR integrations unassessed, over-privileged accounts |
 | Privacy | Initiated | Privacy program in early stages, no formal privacy notice |
@@ -48,9 +48,9 @@ not just at a point in time.**
 
 | Element | Definition |
 |---------|-----------|
-| Observation period | Minimum 6 months — controls must operate consistently throughout |
+| Observation period | No fixed AICPA minimum; 3 months planned here — controls must operate consistently throughout |
 | Auditor expectation | Evidence of consistent control operation — logs, reviews, documented procedures |
-| Pass/fail criteria | Controls designed appropriately AND operating effectively |
+| What the auditor decides | An opinion on whether controls were designed appropriately AND operated effectively, noting any exceptions |
 | Clinical context | Every control assessed against clinical workflow impact before finalization |
 
 **For each TSC, three determinations are made:**
@@ -229,7 +229,7 @@ lack entirely.
 | Data subject rights process | None | No process for responding to patient data requests | ❌ |
 | Privacy incident response | None | No privacy-specific incident response process | ❌ |
 | Privacy Officer program | Initiated | Recently hired Privacy Officer — program in early stages | ⚠️ |
-| Third-party privacy obligations | None | No formal privacy requirements for EHR integration partners | ❌ |
+| Third-party privacy obligations | None | BAAs and privacy requirements not verified for third parties handling PHI, such as AWS | ❌ |
 
 **Note on Privacy Officer:**
 The recently hired Privacy Officer is CareStream's most important
@@ -246,18 +246,18 @@ without dedicated ownership.
 
 | Criteria | Implemented | Partial | Absent | Maturity |
 |----------|------------|---------|--------|---------|
-| Security | 0 | 6 | 14 | 🔴 Minimal |
+| Security | 0 | 8 | 23 | 🔴 Minimal |
 | Availability | 0 | 2 | 5 | 🔴 Minimal |
-| Confidentiality | 2 | 4 | 4 | 🟡 Partial |
+| Confidentiality | 2 | 3 | 3 | 🟡 Partial |
 | Privacy | 0 | 2 | 7 | 🔴 Initiated |
 
 **Target maturity — post remediation:**
 
 | Criteria | Target | Timeline |
 |----------|--------|---------|
-| Security | 🟢 Defined | 6 months |
+| Security | 🟢 Defined | 3 months |
 | Availability | 🟡 Partial | 6 months |
-| Confidentiality | 🟢 Defined | 4 months |
+| Confidentiality | 🟢 Defined | 3 months |
 | Privacy | 🟡 Partial | 6 months |
 
 ---
@@ -270,5 +270,5 @@ without dedicated ownership.
 
 ---
 
-*Part of the [grc-carestream-soc2](../README.md) repository.*
+*Part of the [grc-carestream-soc2](README.md) repository.*
 *Next: [hipaa-soc2-crosswalk.md](hipaa-soc2-crosswalk.md)*

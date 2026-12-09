@@ -1,7 +1,13 @@
 # Executive Summary
 > CareStream needs a SOC 2 Type II report in 4 months.
-> That's not possible. Here's what is — and why it's enough
-> to protect the contracts that matter.
+> That isn't realistic. Here's what is — and how to
+> protect the contracts that matter.
+
+> **Note:** CareStream Health Technologies is a fictional company
+> created for this portfolio case study. Its people, customers,
+> incident and business figures are invented. Epic, Cerner,
+> Allscripts and AWS are real vendors; their connection to
+> CareStream is part of the scenario.
 
 ---
 
@@ -25,18 +31,18 @@ A third prospect representing $800K ARR will not sign without one.
 
 This assessment evaluated CareStream's current SOC 2 and HIPAA
 compliance posture. The finding is direct: CareStream has basic
-technical controls in place but no formal security program. 28
-gaps require remediation — 10 of them immediately.
+technical controls in place but no formal security program. 29
+gaps require remediation — 11 of them immediately.
 
 ---
 
 ## What We Found
 
-**28 findings across SOC 2 and HIPAA. 10 are critical.**
+**29 findings across SOC 2 and HIPAA. 11 are critical.**
 
 | Status | Count | Meaning |
 |--------|-------|---------|
-| Critical | 10 | Immediate risk — auditor will flag immediately |
+| Critical | 11 | Immediate risk — auditor will flag immediately |
 | High | 12 | Required before observation period can begin |
 | Moderate | 6 | Required for sustained compliance |
 
@@ -63,10 +69,12 @@ all three. Combined annual value: estimated $1.2M–$2M.
 
 **2. HIPAA liability**
 The terminated employee access incident is an unresolved
-potential HIPAA breach. If investigated by HHS Office for
-Civil Rights, fines range from $100 to $50,000 per violation
-— up to $1.9M per violation category annually. The longer
-the root cause remains unresolved, the greater the exposure.
+potential HIPAA breach that has never had a formal breach risk
+assessment. If it was a breach, the 60-day deadline for telling
+the affected hospital has passed. Civil penalties (2026 amounts)
+run from $145 to $2,190,294 per violation depending on how
+culpable the organization was, with an annual cap of $2,190,294
+for repeat violations of the same requirement.
 
 **3. Patient safety**
 Absent session management controls mean patient records are
@@ -81,19 +89,19 @@ that affects care delivery.
 
 **This is the most important section of this document.**
 
-CareStream cannot produce a SOC 2 Type II report in 4 months.
-This is not a remediation failure — it is a mathematical
-constraint of the SOC 2 standard. Type II requires a minimum
-6-month observation period. No amount of accelerated remediation
-changes that requirement.
+CareStream cannot realistically produce a SOC 2 Type II report
+in 4 months. A Type II report tests whether controls kept working
+over a period of time. The AICPA does not set a fixed minimum,
+but 3 months is the shortest period typically seen — and most of
+CareStream's controls still have to be built.
 
 **What CareStream can do in 4 months:**
 
 | Deliverable | Timeline | Value |
 |-------------|---------|-------|
-| SOC 2 Type I report | Month 4 | Demonstrates controls are designed correctly — acceptable bridge for most enterprise customers |
-| Full remediation of 10 critical findings | Month 1 | Shows immediate action on identified gaps |
-| SOC 2 auditor engaged and observation period begun | Month 1 | Demonstrates committed compliance path |
+| SOC 2 Type I report | Month 4 | Demonstrates controls are designed correctly — a possible bridge, if customers agree |
+| Full remediation of 11 critical findings | Month 1 | Shows immediate action on identified gaps |
+| SOC 2 auditor engaged and scoping begun | Month 1 | Demonstrates committed compliance path |
 | Written compliance roadmap for customers | Month 1 | Proactive communication builds trust |
 
 **The customer conversation:**
@@ -109,22 +117,23 @@ who receives silence followed by a missed deadline.
 
 ## What Needs to Happen
 
-**Ten critical actions — the first two start this week:**
+**Eleven critical actions — the first three start this week:**
 
 | Priority | Action | Owner | Timeline |
 |----------|--------|-------|---------|
 | 1 | Implement formal offboarding — revoke access on termination | HR + Engineering | This week |
-| 2 | Engage SOC 2 auditor — begin scoping | CEO + GRC | This week |
-| 3 | Design and implement context-aware session management | Engineering + CMO | 30 days |
-| 4 | Execute BAAs with EHR integration partners | Legal + Privacy Officer | 30 days |
-| 5 | Formally assess FHIR integrations | Head of Engineering | 30 days |
-| 6 | Define security roles and responsibilities | CEO + CTO | 30 days |
-| 7 | Launch security awareness training — clinical focused | Privacy Officer + HR | 30 days |
-| 8 | Implement formal access review process | GRC + Engineering | 30 days |
-| 9 | Establish incident response plan | CTO + Legal | 30 days |
-| 10 | Document security policies | CTO + Privacy Officer | 30 days |
+| 2 | Complete HIPAA breach risk assessment of the former employee's access | Privacy Officer + Legal | This week |
+| 3 | Engage SOC 2 auditor — begin scoping | CEO + GRC | This week |
+| 4 | Design and implement context-aware session management | Engineering + CMO | 30 days |
+| 5 | Confirm and sign BAAs with hospital customers and AWS | Legal + Privacy Officer | 30 days |
+| 6 | Formally assess FHIR integrations | Head of Engineering | 30 days |
+| 7 | Define security roles and responsibilities | CEO + CTO | 30 days |
+| 8 | Launch security awareness training — clinical focused | Privacy Officer + HR | 30 days |
+| 9 | Implement formal access review process | GRC + Engineering | 30 days |
+| 10 | Establish incident response plan | CTO + Legal | 30 days |
+| 11 | Document security policies | CTO + Privacy Officer | 30 days |
 
-*Full remediation roadmap with all 28 findings in
+*Full remediation roadmap with all 29 findings in
 [remediation-roadmap.md](remediation-roadmap.md).*
 
 ---
@@ -135,21 +144,20 @@ who receives silence followed by a missed deadline.
 
 | Milestone | Timeline |
 |-----------|---------|
-| Auditor engaged — observation period begins | Week 2 |
-| 10 critical findings resolved | Month 1 |
+| Auditor engaged — scoping begins | Week 2 |
+| 11 critical findings resolved | Month 1 |
 | Customer communication sent — Type I path explained | Month 1 |
-| 12 high findings resolved — observation period active | Month 3 |
+| 12 high findings resolved | Month 3 |
 | SOC 2 Type I report issued | Month 4 |
 | Type I report delivered to contract renewal customers | Month 4 |
+| 3-month Type II test period | Months 4–6 |
 | 6 moderate findings resolved | Month 6 |
-| SOC 2 Type II observation period complete | Month 7 |
-| SOC 2 Type II report issued | Month 7 |
+| SOC 2 Type II report issued | Around month 7 |
 
 **The business case:**
 CareStream's at-risk contract value is estimated at
-$1.2M–$2M annually. The cost of a SOC 2 Type I audit
-ranges from $15K–$30K. The cost of a Type II audit ranges
-from $30K–$60K. The return on compliance investment —
+$1.2M–$2M annually. A SOC 2 Type I audit is estimated at
+$15K–$30K and a Type II audit at $30K–$60K. The return on compliance investment —
 measured against contracts at risk — is significant.
 
 **One final note:**
@@ -173,5 +181,5 @@ must use it, not for them.
 
 ---
 
-*Part of the [grc-carestream-soc2](../README.md) repository.*
-*Return to: [README.md](../README.md)*
+*Part of the [grc-carestream-soc2](README.md) repository.*
+*Return to: [README.md](README.md)*
